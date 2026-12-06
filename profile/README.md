@@ -11,11 +11,26 @@
 
 ### 오픈소스
 
-| 프로젝트 | 설명 | npm |
+카카오톡 봇을 만들고 돌리는 데 쓰는 도구들입니다. 아래 순서대로 서로 맞물립니다.
+
+```
+카카오톡 앱 ← Iris-EX 데몬 ← node-iris 봇
+
+Iris-Box             : 카카오톡 앱과 Iris-EX 설치를 한 번에 묶음
+create-node-iris-app : node-iris 봇 프로젝트를 만듦
+```
+
+| 프로젝트 | 설명 | 상태 |
 | --- | --- | --- |
-| [node-iris](https://github.com/delivery-junior/node-iris) | 카카오톡 봇을 TypeScript 로 — [Iris](https://github.com/dolidolih/Iris) 기반 Node.js 봇 프레임워크 (컨트롤러·데코레이터·스케줄러) | [![npm](https://img.shields.io/npm/v/@delivery-junior/node-iris.svg)](https://www.npmjs.com/package/@delivery-junior/node-iris) |
-| [create-node-iris-app](https://github.com/delivery-junior/create-node-iris-app) | 명령 한 줄로 node-iris 봇 프로젝트를 만드는 생성기 | [![npm](https://img.shields.io/npm/v/@delivery-junior/create-node-iris-app.svg)](https://www.npmjs.com/package/@delivery-junior/create-node-iris-app) |
+| [node-iris](https://github.com/delivery-junior/node-iris) | TypeScript 카카오톡 봇 라이브러리 — 컨트롤러·데코레이터·스케줄러 (npm `@delivery-junior/node-iris`) | [![npm](https://img.shields.io/npm/v/@delivery-junior/node-iris.svg)](https://www.npmjs.com/package/@delivery-junior/node-iris) [![CI](https://github.com/delivery-junior/node-iris/actions/workflows/ci.yml/badge.svg)](https://github.com/delivery-junior/node-iris/actions/workflows/ci.yml) [![license](https://img.shields.io/github/license/delivery-junior/node-iris)](https://github.com/delivery-junior/node-iris/blob/main/LICENSE) |
+| [create-node-iris-app](https://github.com/delivery-junior/create-node-iris-app) | 명령 한 줄로 node-iris 봇 프로젝트를 만드는 생성기 (npm `@delivery-junior/create-node-iris-app`) | [![npm](https://img.shields.io/npm/v/@delivery-junior/create-node-iris-app.svg)](https://www.npmjs.com/package/@delivery-junior/create-node-iris-app) [![CI](https://github.com/delivery-junior/create-node-iris-app/actions/workflows/ci.yml/badge.svg)](https://github.com/delivery-junior/create-node-iris-app/actions/workflows/ci.yml) [![license](https://img.shields.io/github/license/delivery-junior/create-node-iris-app)](https://github.com/delivery-junior/create-node-iris-app/blob/main/LICENSE) |
+| [Iris-EX](https://github.com/delivery-junior/Iris-EX) | [Iris](https://github.com/dolidolih/Iris) 데몬 fork — 실시간 감지·토큰 인증·TLS·새 대시보드 | pre-release · 기기 검증 전<br>[![build](https://github.com/delivery-junior/Iris-EX/actions/workflows/build.yml/badge.svg)](https://github.com/delivery-junior/Iris-EX/actions/workflows/build.yml) |
+| [Iris-Box](https://github.com/delivery-junior/Iris-Box) | 카카오톡 봇 환경을 명령 하나로 묶는 도구 | 설계 단계 · 저장소 공개 준비 중 |
+
+봇을 새로 시작한다면:
 
 ```bash
 npm create @delivery-junior/node-iris-app@latest
 ```
+
+Iris-EX 는 아직 실제 기기에서 검증하지 않은 pre-release 이고, Iris-Box 는 설계 단계입니다. 지금 바로 쓸 수 있는 것은 node-iris 와 create-node-iris-app 입니다.
