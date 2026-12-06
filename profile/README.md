@@ -15,7 +15,9 @@
 
 ```
 카카오톡 앱 ← Iris-EX 데몬 ← node-iris 봇
-              (Iris-Box 가 설치를 묶음)   (create-node-iris-app 이 봇을 만듦)
+
+Iris-Box             : 카카오톡 앱과 Iris-EX 설치를 한 번에 묶음
+create-node-iris-app : node-iris 봇 프로젝트를 만듦
 ```
 
 | 프로젝트 | 설명 | 상태 |
